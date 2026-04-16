@@ -14,7 +14,7 @@ import logging
 
 URL = 'https://v2.jokeapi.dev/joke/Programming?blacklistFlags=nsfw,religious,political,racist,sexist,explicit'
 
-with open('Python CS\creds_email.json', 'r') as f:
+with open('creds_email.json', 'r') as f:
     creds = json.load(f)
     f.close()
 
