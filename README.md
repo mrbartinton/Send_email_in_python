@@ -10,7 +10,7 @@ Fetches programming jokes with content filters to exclude inappropriate material
 
 **Credential Management**
 ```python
-with open('Python CS/creds_email.json', 'r') as f:
+with open('creds_email.json', 'r') as f:
     creds = json.load(f)
 ```
 Loads email credentials from external JSON file to keep sensitive data separate from source code.
